@@ -1,0 +1,3 @@
+password=asdfasdfasdf23423
+AWS_ACCESS_KEY=AKIAYHZVQWYRINYZRAFT
+aws_secret_access_key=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
